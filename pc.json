@@ -1,18 +1,26 @@
 {
   "minVersion": null,
-  "pcLatestVersion": "3.5.0",
+  "pcLatestVersion": "3.5.1",
   "pcDownloadUrl": null,
-  "pcDownloadUrlPortable": "https://github.com/allday-lib/wm-dist/releases/download/pc-v3.5.0/Seojae-3.5.0-portable.zip",
-  "pcDownloadUrlSetup": "https://github.com/allday-lib/wm-dist/releases/download/pc-v3.5.0/Seojae-3.5.0-setup.exe",
-  "pcMacLatestVersion": "3.5.0",
-  "pcDownloadUrlMacArm64": "https://github.com/allday-lib/wm-dist/releases/download/mac-v3.5.0/Seojae-3.5.0-mac-arm64.zip",
-  "pcDownloadUrlMacX64": "https://github.com/allday-lib/wm-dist/releases/download/mac-v3.5.0/Seojae-3.5.0-mac-x64.zip",
+  "pcDownloadUrlPortable": "https://github.com/allday-lib/wm-dist/releases/download/pc-v3.5.1/Seojae-3.5.1-portable.zip",
+  "pcDownloadUrlSetup": "https://github.com/allday-lib/wm-dist/releases/download/pc-v3.5.1/Seojae-3.5.1-setup.exe",
+  "pcMacLatestVersion": "3.5.1",
+  "pcDownloadUrlMacArm64": "https://github.com/allday-lib/wm-dist/releases/download/mac-v3.5.1/Seojae-3.5.1-mac-arm64.zip",
+  "pcDownloadUrlMacX64": "https://github.com/allday-lib/wm-dist/releases/download/mac-v3.5.1/Seojae-3.5.1-mac-x64.zip",
   "premiumGateEnabled": true,
   "premiumFreeQuota": 10,
   "betaEnabled": false,
   "quotaServerUrl": "https://wm-quota.allday-lib.workers.dev",
   "trialDays": 30,
   "pcReleaseNotes": [
+    {
+      "version": "3.5.1",
+      "items": [
+        "다른 기기에서 보낸 파일을 「PC 에 관리폴더가 없습니다」라며 받지 못하던 문제를 고쳤습니다.",
+        "이름이 공백만 다른 파일이 있으면 새로 고침(F5) 동기화가 끝까지 되지 않던 문제를 고쳤습니다.",
+        "뷰어 [개별설정] 단추 이름을 「기본값 저장」 · 「되돌리기」로 바꿨습니다."
+      ]
+    },
     {
       "version": "3.5.0",
       "items": [
@@ -21,13 +29,6 @@
         "자동 읽기: 이어보기 자동 스크롤 · 페이지 자동 넘김, 읽기 속도 측정.",
         "오늘의 문장 · 문장 카드 4가지 모양 · 관리 제외 작품 목록.",
         "#태그 검색 · 작품명 칸 등 검색과 뷰어 개선."
-      ]
-    },
-    {
-      "version": "3.4.1",
-      "items": [
-        "모바일 연동 아이콘 · 「모바일 연동」 창: 알림 종 옆 아이콘으로 연동 상태를 늘 확인하고, 받은 파일 · 보낸 파일 · 삭제된 파일을 한 창에서 봅니다.",
-        "삭제된 파일 알림: 한쪽에서 지운 파일을 알려 주고, 같은 방식(파일만 / 정보까지)으로 지울지 고릅니다."
       ]
     }
   ]
