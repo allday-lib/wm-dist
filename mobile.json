@@ -10,6 +10,7 @@
   "quotaServerUrl": "https://wm-quota.allday-lib.workers.dev",
   "storeUrl": "https://play.google.com/store/apps/details?id=com.alldaylib.seojae",
   "iosStoreUrl": "https://apps.apple.com/app/id6834825869",
+  "iosLatestVersion": 20,
   "feedbackPrompt": false,
   "review": {
     "finishes": 0
