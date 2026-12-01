@@ -1,18 +1,25 @@
 {
   "minVersion": null,
-  "pcLatestVersion": "3.5.1",
+  "pcLatestVersion": "3.5.2",
   "pcDownloadUrl": null,
-  "pcDownloadUrlPortable": "https://github.com/allday-lib/wm-dist/releases/download/pc-v3.5.1/Seojae-3.5.1-portable.zip",
-  "pcDownloadUrlSetup": "https://github.com/allday-lib/wm-dist/releases/download/pc-v3.5.1/Seojae-3.5.1-setup.exe",
-  "pcMacLatestVersion": "3.5.1",
-  "pcDownloadUrlMacArm64": "https://github.com/allday-lib/wm-dist/releases/download/mac-v3.5.1/Seojae-3.5.1-mac-arm64.zip",
-  "pcDownloadUrlMacX64": "https://github.com/allday-lib/wm-dist/releases/download/mac-v3.5.1/Seojae-3.5.1-mac-x64.zip",
+  "pcDownloadUrlPortable": "https://github.com/allday-lib/wm-dist/releases/download/pc-v3.5.2/Seojae-3.5.2-portable.zip",
+  "pcDownloadUrlSetup": "https://github.com/allday-lib/wm-dist/releases/download/pc-v3.5.2/Seojae-3.5.2-setup.exe",
+  "pcMacLatestVersion": "3.5.2",
+  "pcDownloadUrlMacArm64": "https://github.com/allday-lib/wm-dist/releases/download/mac-v3.5.2/Seojae-3.5.2-mac-arm64.zip",
+  "pcDownloadUrlMacX64": "https://github.com/allday-lib/wm-dist/releases/download/mac-v3.5.2/Seojae-3.5.2-mac-x64.zip",
   "premiumGateEnabled": true,
   "premiumFreeQuota": 10,
   "betaEnabled": false,
   "quotaServerUrl": "https://wm-quota.allday-lib.workers.dev",
   "trialDays": 30,
   "pcReleaseNotes": [
+    {
+      "version": "3.5.2",
+      "items": [
+        "다른 기기에서 받은 작품에 보낸 기기의 태그 · 표지가 채워지지 않던 문제를 고쳤습니다.",
+        "작품 정보를 가져올 때 비어 있는 작가 칸을 연재처 작가로 채웁니다."
+      ]
+    },
     {
       "version": "3.5.1",
       "items": [
