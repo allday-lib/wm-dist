@@ -13,5 +13,17 @@
   "feedbackPrompt": false,
   "review": {
     "finishes": 0
+  },
+  "iosNotice": {
+    "id": "2026-12-01-icloud",
+    "title": "iCloud 폴더의 책이 보이지 않을 때",
+    "body": "iCloud Drive 폴더를 관리 폴더로 쓰는데 책이 보이지 않으면, 그 책들이 아직 iPhone·iPad로 내려받아지지 않은 상태일 수 있습니다.\n파일 앱에서 그 폴더를 길게 눌러 「다운로드」를 누른 뒤, 서재의 정석에서 목록을 새로고침해 주세요.\n다음 업데이트(이번 주 안 예상)에서 앱이 직접 받아 오도록 고칩니다.",
+    "title_en": "If books in your iCloud folder don't appear",
+    "body_en": "If you use an iCloud Drive folder as a managed folder and its books don't appear, they may not have been downloaded to your iPhone or iPad yet.\nIn the Files app, long-press that folder, tap \"Download\", then refresh the list in Shelfwise.\nThe next update (expected this week) will download them automatically.",
+    "title_ja": "iCloudフォルダの本が表示されないとき",
+    "body_ja": "iCloud Driveのフォルダを管理フォルダにしていて本が表示されない場合、その本がまだiPhone・iPadにダウンロードされていない可能性があります。\nファイルアプリでそのフォルダを長押しして「ダウンロード」をタップし、書斎の定番で一覧を更新してください。\n次のアップデート（今週中の予定）で、アプリが自動でダウンロードするよう修正します。",
+    "title_zh": "iCloud 文件夹中的书不显示时",
+    "body_zh": "如果将 iCloud Drive 文件夹用作管理文件夹而书没有显示，可能是这些书还没有下载到 iPhone·iPad。\n请在“文件”应用中长按该文件夹，点击“下载”，然后在书斋定式中刷新列表。\n下次更新（预计本周内）将改为由应用自动下载。",
+    "below": 20
   }
 }
