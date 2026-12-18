@@ -1,18 +1,25 @@
 {
   "minVersion": null,
-  "pcLatestVersion": "3.5.3",
+  "pcLatestVersion": "3.6.0",
   "pcDownloadUrl": null,
-  "pcDownloadUrlPortable": "https://github.com/allday-lib/wm-dist/releases/download/pc-v3.5.3/Seojae-3.5.3-portable.zip",
-  "pcDownloadUrlSetup": "https://github.com/allday-lib/wm-dist/releases/download/pc-v3.5.3/Seojae-3.5.3-setup.exe",
-  "pcMacLatestVersion": "3.5.3",
-  "pcDownloadUrlMacArm64": "https://github.com/allday-lib/wm-dist/releases/download/mac-v3.5.3/Seojae-3.5.3-mac-arm64.zip",
-  "pcDownloadUrlMacX64": "https://github.com/allday-lib/wm-dist/releases/download/mac-v3.5.3/Seojae-3.5.3-mac-x64.zip",
+  "pcDownloadUrlPortable": "https://github.com/allday-lib/wm-dist/releases/download/pc-v3.6.0/Seojae-3.6.0-portable.zip",
+  "pcDownloadUrlSetup": "https://github.com/allday-lib/wm-dist/releases/download/pc-v3.6.0/Seojae-3.6.0-setup.exe",
+  "pcMacLatestVersion": "3.6.0",
+  "pcDownloadUrlMacArm64": "https://github.com/allday-lib/wm-dist/releases/download/mac-v3.6.0/Seojae-3.6.0-mac-arm64.zip",
+  "pcDownloadUrlMacX64": "https://github.com/allday-lib/wm-dist/releases/download/mac-v3.6.0/Seojae-3.6.0-mac-x64.zip",
   "premiumGateEnabled": true,
   "premiumFreeQuota": 10,
   "betaEnabled": false,
   "quotaServerUrl": "https://wm-quota.allday-lib.workers.dev",
   "trialDays": 30,
   "pcReleaseNotes": [
+    {
+      "version": "3.6.0",
+      "items": [
+        "읽기 모드·서재 관리 모드, 원드라이브·드롭박스·나스 폴더를 그대로 서재로 쓰는 클라우드 관리 폴더(프리미엄)를 더했습니다.",
+        "나의 캐릭터(전직), 낭독 발음 사전·대사 갈라 읽기, 독서 기록 타이머, 뷰어 클릭 영역 설정을 더했습니다."
+      ]
+    },
     {
       "version": "3.5.3",
       "items": [
