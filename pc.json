@@ -1,9 +1,9 @@
 {
   "minVersion": null,
-  "pcLatestVersion": "3.6.1",
+  "pcLatestVersion": "3.6.2",
   "pcDownloadUrl": null,
-  "pcDownloadUrlPortable": "https://github.com/allday-lib/wm-dist/releases/download/pc-v3.6.1/Seojae-3.6.1-portable.zip",
-  "pcDownloadUrlSetup": "https://github.com/allday-lib/wm-dist/releases/download/pc-v3.6.1/Seojae-3.6.1-setup.exe",
+  "pcDownloadUrlPortable": "https://github.com/allday-lib/wm-dist/releases/download/pc-v3.6.2/Seojae-3.6.2-portable.zip",
+  "pcDownloadUrlSetup": "https://github.com/allday-lib/wm-dist/releases/download/pc-v3.6.2/Seojae-3.6.2-setup.exe",
   "pcMacLatestVersion": "3.6.2",
   "pcDownloadUrlMacArm64": "https://github.com/allday-lib/wm-dist/releases/download/mac-v3.6.2/Seojae-3.6.2-mac-arm64.zip",
   "pcDownloadUrlMacX64": "https://github.com/allday-lib/wm-dist/releases/download/mac-v3.6.2/Seojae-3.6.2-mac-x64.zip",
