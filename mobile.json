@@ -12,6 +12,7 @@
   "iosStoreUrl": "https://apps.apple.com/app/id6834825869",
   "iosLatestVersion": 30,
   "feedbackPrompt": false,
+  "crashProfiler": false,
   "review": {
     "finishes": 0
   },
